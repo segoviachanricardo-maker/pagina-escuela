@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Escuela Virtual</title>
+  <link rel="stylesheet" href="css.css">
+  <script src="form.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h2>enviar registro</h2>
+  <form id="miFormulario">
+
+ <label for="carrera">carrera</label>
+      <select id="carrera" name="carrera" required>
+        <option value="">-- Elige una opción --</option>
+        <option value="Diseño Gráfico Digital">Diseño Gráfico Digital</option>
+        <option value="Programación Web"> Programación Web</option>
+        <option value="Animación 3D">Animación 3D</option>
+        <option value="Marketing Digital">Marketing Digital</option>
+      </select>
+
+
+    <label>Nombre:</label><br><input type="text"id="nombre" required><br><br>
+    <label>apellidos:</label><br><input type="text"id="apellidos" required><br><br>
+    <label>Teléfono:</label><br><input type="text"id="telefono" required><br><br>
+    <label>correo:</label><br><input type="correo"id="correo" required><br><br>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script>
+
+     const url ="https://script.google.com/macros/s/AKfycby6Lr2w7fe-YKYCeszF7JaW5MTDDWfuWRGpVTTvkf8V08hnHMBFrfAqpp05SRTqbQxQ/exec";
+
+    document.getElementById("miFormulario")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const datos = {
+        nombre: document.getElementById("nombre").value,
+        telefono: document.getElementById("telefono").value,
+        correo: document.getElementById("correo").value,
+        apellidos: document.getElementById("apellidos").value,
+        carrera: document.getElementById("carrera").value
+        
+        
+    };
+
+    fetch(url, {
+        method: "POST",
+        body: JSON.stringify(datos)
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("mensaje").innerHTML = 
+        "Datos guardados correctamente ✔️";
+        document.getElementById("miFormulario").reset();
+    })
+    .catch(error => {
+        document.getElementById("mensaje").innerHTML = 
+        "Error al guardar ❌";
+    });
+
+});
+
+</script>
+
+
+
+</body>
+</html>

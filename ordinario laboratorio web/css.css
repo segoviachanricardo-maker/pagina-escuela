@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+header {
+  background: #004080;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.presentacion {
+  text-align: center;
+  padding: 30px;
+}
+
+.presentacion img {
+  width: 60%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.formulario {
+  background: white;
+  padding: 20px;
+  margin: 30px auto;
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  background: #004080;
+  color: white;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0066cc;
+}
+
+/* Sección azul inferior */
+.presentacion.azul {
+  background: #004080;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.presentacion.azul img {
+  width: 50%;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 3px solid white;
+}
+
+img {
+  width: 60%; /* reduce el ancho relativo */
+  max-width: 800px; /* limita el tamaño máximo */
+  height: auto; /* mantiene proporción */
+}
+
+.contenedor {
+  text-align: center;
+}
+
+.contenedor img {
+  display: inline-block;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+h1, h2, p {
+  text-align: center;
+}
+
+/* Centrar el menú de navegación */
+nav ul {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 15px; /* espacio entre opciones */
+}
+
+/* Centrar títulos y subtítulos */
+h1, h2, p {
+  text-align: center;
+}
+
+/* Centrar la imagen */
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+form {
+  max-width: 400px; /* ajusta el tamaño según tu gusto */
+  margin: 0 auto; /* centra el formulario */
+  padding: 20px;
+  background-color: #f9f9f9; /* opcional, para destacar */
+  border-radius: 8px;
+}
+
